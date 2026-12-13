@@ -1,7 +1,7 @@
 {
   "name": "URPC",
-  "version": "1.1.1",
-  "minimum_awt_version": "27.2.0",
+  "version": "2.0.0",
+  "minimum_awt_version": "28.0.0",
   "maximum_awt_version": null,
   "author": "ElStefanos",
   "type": 1,
